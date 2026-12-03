@@ -1,3 +1,7 @@
+<!-- AI-NOW-BRAND:START -->
+<p align="center"><img src="assets/logo.png" width="160" alt="renaissance-wiki logo"></p>
+<!-- AI-NOW-BRAND:END -->
+
 # Renaissance Art History Wiki
 
 An English-language collection of 50 introductory notes on Renaissance art history. The notes are intended as seed content for a personal or local wiki, classroom exploration, or further research.
