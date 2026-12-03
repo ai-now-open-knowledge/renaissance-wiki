@@ -1,0 +1,2007 @@
+{
+  "version": "300-draft-1",
+  "original_notes": 50,
+  "new_notes": 250,
+  "notes": [
+    {
+      "id": "REN-051",
+      "title": "Italian city-states",
+      "section": "Contexts Institutions",
+      "slug": "italian-city-states",
+      "path": "topics/01-contexts-institutions/italian-city-states.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-052",
+      "title": "Republican Florence",
+      "section": "Contexts Institutions",
+      "slug": "republican-florence",
+      "path": "topics/01-contexts-institutions/republican-florence.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-053",
+      "title": "Medici banking networks",
+      "section": "Contexts Institutions",
+      "slug": "medici-banking-networks",
+      "path": "topics/01-contexts-institutions/medici-banking-networks.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-054",
+      "title": "Papal Rome",
+      "section": "Contexts Institutions",
+      "slug": "papal-rome",
+      "path": "topics/01-contexts-institutions/papal-rome.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-055",
+      "title": "Venetian republic",
+      "section": "Contexts Institutions",
+      "slug": "venetian-republic",
+      "path": "topics/01-contexts-institutions/venetian-republic.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-056",
+      "title": "Mantua and the Gonzaga",
+      "section": "Contexts Institutions",
+      "slug": "mantua-and-the-gonzaga",
+      "path": "topics/01-contexts-institutions/mantua-and-the-gonzaga.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-057",
+      "title": "Ferrara and the Este",
+      "section": "Contexts Institutions",
+      "slug": "ferrara-and-the-este",
+      "path": "topics/01-contexts-institutions/ferrara-and-the-este.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-058",
+      "title": "Urbino and court culture",
+      "section": "Contexts Institutions",
+      "slug": "urbino-and-court-culture",
+      "path": "topics/01-contexts-institutions/urbino-and-court-culture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-059",
+      "title": "Milan under the Sforza",
+      "section": "Contexts Institutions",
+      "slug": "milan-under-the-sforza",
+      "path": "topics/01-contexts-institutions/milan-under-the-sforza.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-060",
+      "title": "Naples and Aragonese patronage",
+      "section": "Contexts Institutions",
+      "slug": "naples-and-aragonese-patronage",
+      "path": "topics/01-contexts-institutions/naples-and-aragonese-patronage.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-061",
+      "title": "The Holy Roman Empire",
+      "section": "Contexts Institutions",
+      "slug": "the-holy-roman-empire",
+      "path": "topics/01-contexts-institutions/the-holy-roman-empire.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-062",
+      "title": "Burgundian court culture",
+      "section": "Contexts Institutions",
+      "slug": "burgundian-court-culture",
+      "path": "topics/01-contexts-institutions/burgundian-court-culture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-063",
+      "title": "The Hanseatic cities",
+      "section": "Contexts Institutions",
+      "slug": "the-hanseatic-cities",
+      "path": "topics/01-contexts-institutions/the-hanseatic-cities.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-064",
+      "title": "Civic guilds and commissions",
+      "section": "Contexts Institutions",
+      "slug": "civic-guilds-and-commissions",
+      "path": "topics/01-contexts-institutions/civic-guilds-and-commissions.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-065",
+      "title": "Lay confraternities",
+      "section": "Contexts Institutions",
+      "slug": "lay-confraternities",
+      "path": "topics/01-contexts-institutions/lay-confraternities.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-066",
+      "title": "Hospitals and charity",
+      "section": "Contexts Institutions",
+      "slug": "hospitals-and-charity",
+      "path": "topics/01-contexts-institutions/hospitals-and-charity.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-067",
+      "title": "University and scholastic culture",
+      "section": "Contexts Institutions",
+      "slug": "university-and-scholastic-culture",
+      "path": "topics/01-contexts-institutions/university-and-scholastic-culture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-068",
+      "title": "Humanist academies",
+      "section": "Contexts Institutions",
+      "slug": "humanist-academies",
+      "path": "topics/01-contexts-institutions/humanist-academies.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-069",
+      "title": "Printing and publishing centers",
+      "section": "Contexts Institutions",
+      "slug": "printing-and-publishing-centers",
+      "path": "topics/01-contexts-institutions/printing-and-publishing-centers.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-070",
+      "title": "Religious reform before Luther",
+      "section": "Contexts Institutions",
+      "slug": "religious-reform-before-luther",
+      "path": "topics/01-contexts-institutions/religious-reform-before-luther.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-071",
+      "title": "Reformation and image debates",
+      "section": "Contexts Institutions",
+      "slug": "reformation-and-image-debates",
+      "path": "topics/01-contexts-institutions/reformation-and-image-debates.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-072",
+      "title": "Catholic reform and art",
+      "section": "Contexts Institutions",
+      "slug": "catholic-reform-and-art",
+      "path": "topics/01-contexts-institutions/catholic-reform-and-art.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-073",
+      "title": "Ottoman and Italian exchange",
+      "section": "Contexts Institutions",
+      "slug": "ottoman-and-italian-exchange",
+      "path": "topics/01-contexts-institutions/ottoman-and-italian-exchange.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-074",
+      "title": "Atlantic expansion and images",
+      "section": "Contexts Institutions",
+      "slug": "atlantic-expansion-and-images",
+      "path": "topics/01-contexts-institutions/atlantic-expansion-and-images.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-075",
+      "title": "Renaissance periodization",
+      "section": "Contexts Institutions",
+      "slug": "renaissance-periodization",
+      "path": "topics/01-contexts-institutions/renaissance-periodization.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-076",
+      "title": "Lorenzo de Medici",
+      "section": "People Networks",
+      "slug": "lorenzo-de-medici",
+      "path": "topics/02-people-networks/lorenzo-de-medici.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-077",
+      "title": "Cosimo de Medici the Elder",
+      "section": "People Networks",
+      "slug": "cosimo-de-medici-the-elder",
+      "path": "topics/02-people-networks/cosimo-de-medici-the-elder.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-078",
+      "title": "Federico da Montefeltro",
+      "section": "People Networks",
+      "slug": "federico-da-montefeltro",
+      "path": "topics/02-people-networks/federico-da-montefeltro.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-079",
+      "title": "Isabella d Este",
+      "section": "People Networks",
+      "slug": "isabella-d-este",
+      "path": "topics/02-people-networks/isabella-d-este.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-080",
+      "title": "Eleonora of Toledo",
+      "section": "People Networks",
+      "slug": "eleonora-of-toledo",
+      "path": "topics/02-people-networks/eleonora-of-toledo.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-081",
+      "title": "Catherine de Medici",
+      "section": "People Networks",
+      "slug": "catherine-de-medici",
+      "path": "topics/02-people-networks/catherine-de-medici.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-082",
+      "title": "Margaret of Austria",
+      "section": "People Networks",
+      "slug": "margaret-of-austria",
+      "path": "topics/02-people-networks/margaret-of-austria.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-083",
+      "title": "Mary of Hungary",
+      "section": "People Networks",
+      "slug": "mary-of-hungary",
+      "path": "topics/02-people-networks/mary-of-hungary.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-084",
+      "title": "Maximilian I",
+      "section": "People Networks",
+      "slug": "maximilian-i",
+      "path": "topics/02-people-networks/maximilian-i.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-085",
+      "title": "Charles V",
+      "section": "People Networks",
+      "slug": "charles-v",
+      "path": "topics/02-people-networks/charles-v.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-086",
+      "title": "Philip II",
+      "section": "People Networks",
+      "slug": "philip-ii",
+      "path": "topics/02-people-networks/philip-ii.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-087",
+      "title": "Albrecht Durer as entrepreneur",
+      "section": "People Networks",
+      "slug": "albrecht-durer-as-entrepreneur",
+      "path": "topics/02-people-networks/albrecht-durer-as-entrepreneur.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-088",
+      "title": "Hans Holbein the Younger",
+      "section": "People Networks",
+      "slug": "hans-holbein-the-younger",
+      "path": "topics/02-people-networks/hans-holbein-the-younger.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-089",
+      "title": "Lucas Cranach the Elder",
+      "section": "People Networks",
+      "slug": "lucas-cranach-the-elder",
+      "path": "topics/02-people-networks/lucas-cranach-the-elder.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-090",
+      "title": "Pieter Bruegel the Elder",
+      "section": "People Networks",
+      "slug": "pieter-bruegel-the-elder",
+      "path": "topics/02-people-networks/pieter-bruegel-the-elder.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-091",
+      "title": "Sofonisba Anguissola at court",
+      "section": "People Networks",
+      "slug": "sofonisba-anguissola-at-court",
+      "path": "topics/02-people-networks/sofonisba-anguissola-at-court.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-092",
+      "title": "Lavinia Fontana",
+      "section": "People Networks",
+      "slug": "lavinia-fontana",
+      "path": "topics/02-people-networks/lavinia-fontana.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-093",
+      "title": "Artemisia Gentileschi and reception",
+      "section": "People Networks",
+      "slug": "artemisia-gentileschi-and-reception",
+      "path": "topics/02-people-networks/artemisia-gentileschi-and-reception.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-094",
+      "title": "Giovanni Bellini as workshop head",
+      "section": "People Networks",
+      "slug": "giovanni-bellini-as-workshop-head",
+      "path": "topics/02-people-networks/giovanni-bellini-as-workshop-head.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-095",
+      "title": "Andrea Mantegna at Mantua",
+      "section": "People Networks",
+      "slug": "andrea-mantegna-at-mantua",
+      "path": "topics/02-people-networks/andrea-mantegna-at-mantua.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-096",
+      "title": "Vittore Carpaccio",
+      "section": "People Networks",
+      "slug": "vittore-carpaccio",
+      "path": "topics/02-people-networks/vittore-carpaccio.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-097",
+      "title": "Luca Signorelli",
+      "section": "People Networks",
+      "slug": "luca-signorelli",
+      "path": "topics/02-people-networks/luca-signorelli.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-098",
+      "title": "Fra Bartolomeo",
+      "section": "People Networks",
+      "slug": "fra-bartolomeo",
+      "path": "topics/02-people-networks/fra-bartolomeo.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-099",
+      "title": "Perugino",
+      "section": "People Networks",
+      "slug": "perugino",
+      "path": "topics/02-people-networks/perugino.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-100",
+      "title": "Giorgio Vasari as author and artist",
+      "section": "People Networks",
+      "slug": "giorgio-vasari-as-author-and-artist",
+      "path": "topics/02-people-networks/giorgio-vasari-as-author-and-artist.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-101",
+      "title": "Workshop apprenticeship",
+      "section": "Workshops Materials",
+      "slug": "workshop-apprenticeship",
+      "path": "topics/03-workshops-materials/workshop-apprenticeship.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-102",
+      "title": "Guild regulation",
+      "section": "Workshops Materials",
+      "slug": "guild-regulation",
+      "path": "topics/03-workshops-materials/guild-regulation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-103",
+      "title": "Cartoons and transfer",
+      "section": "Workshops Materials",
+      "slug": "cartoons-and-transfer",
+      "path": "topics/03-workshops-materials/cartoons-and-transfer.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-104",
+      "title": "Underdrawing and infrared imaging",
+      "section": "Workshops Materials",
+      "slug": "underdrawing-and-infrared-imaging",
+      "path": "topics/03-workshops-materials/underdrawing-and-infrared-imaging.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-105",
+      "title": "Pigment grinding",
+      "section": "Workshops Materials",
+      "slug": "pigment-grinding",
+      "path": "topics/03-workshops-materials/pigment-grinding.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-106",
+      "title": "Ultramarine and lapis lazuli",
+      "section": "Workshops Materials",
+      "slug": "ultramarine-and-lapis-lazuli",
+      "path": "topics/03-workshops-materials/ultramarine-and-lapis-lazuli.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-107",
+      "title": "Vermilion and red lakes",
+      "section": "Workshops Materials",
+      "slug": "vermilion-and-red-lakes",
+      "path": "topics/03-workshops-materials/vermilion-and-red-lakes.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-108",
+      "title": "Lead white",
+      "section": "Workshops Materials",
+      "slug": "lead-white",
+      "path": "topics/03-workshops-materials/lead-white.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-109",
+      "title": "Verdigris and copper greens",
+      "section": "Workshops Materials",
+      "slug": "verdigris-and-copper-greens",
+      "path": "topics/03-workshops-materials/verdigris-and-copper-greens.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-110",
+      "title": "Gold leaf and gilding",
+      "section": "Workshops Materials",
+      "slug": "gold-leaf-and-gilding",
+      "path": "topics/03-workshops-materials/gold-leaf-and-gilding.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-111",
+      "title": "Egg tempera technique",
+      "section": "Workshops Materials",
+      "slug": "egg-tempera-technique",
+      "path": "topics/03-workshops-materials/egg-tempera-technique.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-112",
+      "title": "Oil painting technique",
+      "section": "Workshops Materials",
+      "slug": "oil-painting-technique",
+      "path": "topics/03-workshops-materials/oil-painting-technique.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-113",
+      "title": "Panel preparation",
+      "section": "Workshops Materials",
+      "slug": "panel-preparation",
+      "path": "topics/03-workshops-materials/panel-preparation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-114",
+      "title": "Canvas painting",
+      "section": "Workshops Materials",
+      "slug": "canvas-painting",
+      "path": "topics/03-workshops-materials/canvas-painting.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-115",
+      "title": "Fresco buon fresco",
+      "section": "Workshops Materials",
+      "slug": "fresco-buon-fresco",
+      "path": "topics/03-workshops-materials/fresco-buon-fresco.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-116",
+      "title": "Fresco secco additions",
+      "section": "Workshops Materials",
+      "slug": "fresco-secco-additions",
+      "path": "topics/03-workshops-materials/fresco-secco-additions.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-117",
+      "title": "Sgraffito decoration",
+      "section": "Workshops Materials",
+      "slug": "sgraffito-decoration",
+      "path": "topics/03-workshops-materials/sgraffito-decoration.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-118",
+      "title": "Bronze lost-wax casting",
+      "section": "Workshops Materials",
+      "slug": "bronze-lost-wax-casting",
+      "path": "topics/03-workshops-materials/bronze-lost-wax-casting.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-119",
+      "title": "Marble quarrying",
+      "section": "Workshops Materials",
+      "slug": "marble-quarrying",
+      "path": "topics/03-workshops-materials/marble-quarrying.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-120",
+      "title": "Stone carving marks",
+      "section": "Workshops Materials",
+      "slug": "stone-carving-marks",
+      "path": "topics/03-workshops-materials/stone-carving-marks.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-121",
+      "title": "Terracotta modeling",
+      "section": "Workshops Materials",
+      "slug": "terracotta-modeling",
+      "path": "topics/03-workshops-materials/terracotta-modeling.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-122",
+      "title": "Glass and enamel",
+      "section": "Workshops Materials",
+      "slug": "glass-and-enamel",
+      "path": "topics/03-workshops-materials/glass-and-enamel.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-123",
+      "title": "Tapestry weaving",
+      "section": "Workshops Materials",
+      "slug": "tapestry-weaving",
+      "path": "topics/03-workshops-materials/tapestry-weaving.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-124",
+      "title": "Embroidery and textile labor",
+      "section": "Workshops Materials",
+      "slug": "embroidery-and-textile-labor",
+      "path": "topics/03-workshops-materials/embroidery-and-textile-labor.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-125",
+      "title": "Conservation and attribution",
+      "section": "Workshops Materials",
+      "slug": "conservation-and-attribution",
+      "path": "topics/03-workshops-materials/conservation-and-attribution.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-126",
+      "title": "Pictorial space as convention",
+      "section": "Image Theory And Vision",
+      "slug": "pictorial-space-as-convention",
+      "path": "topics/04-image-theory-and-vision/pictorial-space-as-convention.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-127",
+      "title": "One-point perspective",
+      "section": "Image Theory And Vision",
+      "slug": "one-point-perspective",
+      "path": "topics/04-image-theory-and-vision/one-point-perspective.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-128",
+      "title": "Multiple vanishing points",
+      "section": "Image Theory And Vision",
+      "slug": "multiple-vanishing-points",
+      "path": "topics/04-image-theory-and-vision/multiple-vanishing-points.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-129",
+      "title": "Foreshortening",
+      "section": "Image Theory And Vision",
+      "slug": "foreshortening",
+      "path": "topics/04-image-theory-and-vision/foreshortening.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-130",
+      "title": "Anamorphosis",
+      "section": "Image Theory And Vision",
+      "slug": "anamorphosis",
+      "path": "topics/04-image-theory-and-vision/anamorphosis.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-131",
+      "title": "Atmospheric perspective",
+      "section": "Image Theory And Vision",
+      "slug": "atmospheric-perspective",
+      "path": "topics/04-image-theory-and-vision/atmospheric-perspective.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-132",
+      "title": "Colorito and disegno",
+      "section": "Image Theory And Vision",
+      "slug": "colorito-and-disegno",
+      "path": "topics/04-image-theory-and-vision/colorito-and-disegno.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-133",
+      "title": "Imitation and invention",
+      "section": "Image Theory And Vision",
+      "slug": "imitation-and-invention",
+      "path": "topics/04-image-theory-and-vision/imitation-and-invention.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-134",
+      "title": "Paragone of arts",
+      "section": "Image Theory And Vision",
+      "slug": "paragone-of-arts",
+      "path": "topics/04-image-theory-and-vision/paragone-of-arts.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-135",
+      "title": "Ut pictura poesis",
+      "section": "Image Theory And Vision",
+      "slug": "ut-pictura-poesis",
+      "path": "topics/04-image-theory-and-vision/ut-pictura-poesis.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-136",
+      "title": "Iconography versus iconology",
+      "section": "Image Theory And Vision",
+      "slug": "iconography-versus-iconology",
+      "path": "topics/04-image-theory-and-vision/iconography-versus-iconology.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-137",
+      "title": "Classical mythology in painting",
+      "section": "Image Theory And Vision",
+      "slug": "classical-mythology-in-painting",
+      "path": "topics/04-image-theory-and-vision/classical-mythology-in-painting.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-138",
+      "title": "Allegory and personification",
+      "section": "Image Theory And Vision",
+      "slug": "allegory-and-personification",
+      "path": "topics/04-image-theory-and-vision/allegory-and-personification.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-139",
+      "title": "Physiognomy and character",
+      "section": "Image Theory And Vision",
+      "slug": "physiognomy-and-character",
+      "path": "topics/04-image-theory-and-vision/physiognomy-and-character.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-140",
+      "title": "Gesture and rhetoric",
+      "section": "Image Theory And Vision",
+      "slug": "gesture-and-rhetoric",
+      "path": "topics/04-image-theory-and-vision/gesture-and-rhetoric.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-141",
+      "title": "The gaze and viewer",
+      "section": "Image Theory And Vision",
+      "slug": "the-gaze-and-viewer",
+      "path": "topics/04-image-theory-and-vision/the-gaze-and-viewer.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-142",
+      "title": "Portrait likeness and idealization",
+      "section": "Image Theory And Vision",
+      "slug": "portrait-likeness-and-idealization",
+      "path": "topics/04-image-theory-and-vision/portrait-likeness-and-idealization.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-143",
+      "title": "Light as theological sign",
+      "section": "Image Theory And Vision",
+      "slug": "light-as-theological-sign",
+      "path": "topics/04-image-theory-and-vision/light-as-theological-sign.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-144",
+      "title": "Shadow and volumetric modeling",
+      "section": "Image Theory And Vision",
+      "slug": "shadow-and-volumetric-modeling",
+      "path": "topics/04-image-theory-and-vision/shadow-and-volumetric-modeling.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-145",
+      "title": "Composition and narrative timing",
+      "section": "Image Theory And Vision",
+      "slug": "composition-and-narrative-timing",
+      "path": "topics/04-image-theory-and-vision/composition-and-narrative-timing.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-146",
+      "title": "Sacra conversazione",
+      "section": "Image Theory And Vision",
+      "slug": "sacra-conversazione",
+      "path": "topics/04-image-theory-and-vision/sacra-conversazione.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-147",
+      "title": "Landscape as subject",
+      "section": "Image Theory And Vision",
+      "slug": "landscape-as-subject",
+      "path": "topics/04-image-theory-and-vision/landscape-as-subject.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-148",
+      "title": "The grotesque ornament",
+      "section": "Image Theory And Vision",
+      "slug": "the-grotesque-ornament",
+      "path": "topics/04-image-theory-and-vision/the-grotesque-ornament.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-149",
+      "title": "Print and the reproducible image",
+      "section": "Image Theory And Vision",
+      "slug": "print-and-the-reproducible-image",
+      "path": "topics/04-image-theory-and-vision/print-and-the-reproducible-image.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-150",
+      "title": "Visual evidence and uncertainty",
+      "section": "Image Theory And Vision",
+      "slug": "visual-evidence-and-uncertainty",
+      "path": "topics/04-image-theory-and-vision/visual-evidence-and-uncertainty.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-151",
+      "title": "Classical orders",
+      "section": "Architecture Urbanism",
+      "slug": "classical-orders",
+      "path": "topics/05-architecture-urbanism/classical-orders.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-152",
+      "title": "Vitruvius and reception",
+      "section": "Architecture Urbanism",
+      "slug": "vitruvius-and-reception",
+      "path": "topics/05-architecture-urbanism/vitruvius-and-reception.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-153",
+      "title": "Brunelleschi and modular design",
+      "section": "Architecture Urbanism",
+      "slug": "brunelleschi-and-modular-design",
+      "path": "topics/05-architecture-urbanism/brunelleschi-and-modular-design.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-154",
+      "title": "Alberti On the Art of Building",
+      "section": "Architecture Urbanism",
+      "slug": "alberti-on-the-art-of-building",
+      "path": "topics/05-architecture-urbanism/alberti-on-the-art-of-building.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-155",
+      "title": "Palazzo Rucellai",
+      "section": "Architecture Urbanism",
+      "slug": "palazzo-rucellai",
+      "path": "topics/05-architecture-urbanism/palazzo-rucellai.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-156",
+      "title": "Palazzo Medici Riccardi",
+      "section": "Architecture Urbanism",
+      "slug": "palazzo-medici-riccardi",
+      "path": "topics/05-architecture-urbanism/palazzo-medici-riccardi.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-157",
+      "title": "Pienza urban planning",
+      "section": "Architecture Urbanism",
+      "slug": "pienza-urban-planning",
+      "path": "topics/05-architecture-urbanism/pienza-urban-planning.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-158",
+      "title": "Ideal city panels",
+      "section": "Architecture Urbanism",
+      "slug": "ideal-city-panels",
+      "path": "topics/05-architecture-urbanism/ideal-city-panels.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-159",
+      "title": "Central-plan churches",
+      "section": "Architecture Urbanism",
+      "slug": "central-plan-churches",
+      "path": "topics/05-architecture-urbanism/central-plan-churches.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-160",
+      "title": "St Peter's rebuilding",
+      "section": "Architecture Urbanism",
+      "slug": "st-peters-rebuilding",
+      "path": "topics/05-architecture-urbanism/st-peters-rebuilding.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-161",
+      "title": "Tempietto of San Pietro in Montorio",
+      "section": "Architecture Urbanism",
+      "slug": "tempietto-of-san-pietro-in-montorio",
+      "path": "topics/05-architecture-urbanism/tempietto-of-san-pietro-in-montorio.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-162",
+      "title": "Engineering the Florence Cathedral dome",
+      "section": "Architecture Urbanism",
+      "slug": "engineering-the-florence-cathedral-dome",
+      "path": "topics/05-architecture-urbanism/engineering-the-florence-cathedral-dome.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-163",
+      "title": "Michelozzo and institutional space",
+      "section": "Architecture Urbanism",
+      "slug": "michelozzo-and-institutional-space",
+      "path": "topics/05-architecture-urbanism/michelozzo-and-institutional-space.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-164",
+      "title": "Andrea Palladio and villas",
+      "section": "Architecture Urbanism",
+      "slug": "andrea-palladio-and-villas",
+      "path": "topics/05-architecture-urbanism/andrea-palladio-and-villas.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-165",
+      "title": "Palladio Teatro Olimpico",
+      "section": "Architecture Urbanism",
+      "slug": "palladio-teatro-olimpico",
+      "path": "topics/05-architecture-urbanism/palladio-teatro-olimpico.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-166",
+      "title": "Villa Rotonda",
+      "section": "Architecture Urbanism",
+      "slug": "villa-rotonda",
+      "path": "topics/05-architecture-urbanism/villa-rotonda.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-167",
+      "title": "Serlio architectural books",
+      "section": "Architecture Urbanism",
+      "slug": "serlio-architectural-books",
+      "path": "topics/05-architecture-urbanism/serlio-architectural-books.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-168",
+      "title": "Vignola and orders",
+      "section": "Architecture Urbanism",
+      "slug": "vignola-and-orders",
+      "path": "topics/05-architecture-urbanism/vignola-and-orders.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-169",
+      "title": "Rustication and façade hierarchy",
+      "section": "Architecture Urbanism",
+      "slug": "rustication-and-fa-ade-hierarchy",
+      "path": "topics/05-architecture-urbanism/rustication-and-fa-ade-hierarchy.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-170",
+      "title": "Loggia and urban threshold",
+      "section": "Architecture Urbanism",
+      "slug": "loggia-and-urban-threshold",
+      "path": "topics/05-architecture-urbanism/loggia-and-urban-threshold.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-171",
+      "title": "Fortification and artillery",
+      "section": "Architecture Urbanism",
+      "slug": "fortification-and-artillery",
+      "path": "topics/05-architecture-urbanism/fortification-and-artillery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-172",
+      "title": "Gardens and hydraulic design",
+      "section": "Architecture Urbanism",
+      "slug": "gardens-and-hydraulic-design",
+      "path": "topics/05-architecture-urbanism/gardens-and-hydraulic-design.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-173",
+      "title": "Scenography and temporary architecture",
+      "section": "Architecture Urbanism",
+      "slug": "scenography-and-temporary-architecture",
+      "path": "topics/05-architecture-urbanism/scenography-and-temporary-architecture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-174",
+      "title": "Town halls and civic image",
+      "section": "Architecture Urbanism",
+      "slug": "town-halls-and-civic-image",
+      "path": "topics/05-architecture-urbanism/town-halls-and-civic-image.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-175",
+      "title": "Architecture as circulation",
+      "section": "Architecture Urbanism",
+      "slug": "architecture-as-circulation",
+      "path": "topics/05-architecture-urbanism/architecture-as-circulation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-176",
+      "title": "Altarpiece functions",
+      "section": "Devotional Visual Culture",
+      "slug": "altarpiece-functions",
+      "path": "topics/06-devotional-visual-culture/altarpiece-functions.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-177",
+      "title": "Polyptychs and frames",
+      "section": "Devotional Visual Culture",
+      "slug": "polyptychs-and-frames",
+      "path": "topics/06-devotional-visual-culture/polyptychs-and-frames.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-178",
+      "title": "Predella narratives",
+      "section": "Devotional Visual Culture",
+      "slug": "predella-narratives",
+      "path": "topics/06-devotional-visual-culture/predella-narratives.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-179",
+      "title": "Annunciation iconography",
+      "section": "Devotional Visual Culture",
+      "slug": "annunciation-iconography",
+      "path": "topics/06-devotional-visual-culture/annunciation-iconography.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-180",
+      "title": "Nativity and Adoration",
+      "section": "Devotional Visual Culture",
+      "slug": "nativity-and-adoration",
+      "path": "topics/06-devotional-visual-culture/nativity-and-adoration.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-181",
+      "title": "Crucifixion imagery",
+      "section": "Devotional Visual Culture",
+      "slug": "crucifixion-imagery",
+      "path": "topics/06-devotional-visual-culture/crucifixion-imagery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-182",
+      "title": "Lamentation and Pieta",
+      "section": "Devotional Visual Culture",
+      "slug": "lamentation-and-pieta",
+      "path": "topics/06-devotional-visual-culture/lamentation-and-pieta.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-183",
+      "title": "Resurrection narrative",
+      "section": "Devotional Visual Culture",
+      "slug": "resurrection-narrative",
+      "path": "topics/06-devotional-visual-culture/resurrection-narrative.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-184",
+      "title": "Last Judgment imagery",
+      "section": "Devotional Visual Culture",
+      "slug": "last-judgment-imagery",
+      "path": "topics/06-devotional-visual-culture/last-judgment-imagery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-185",
+      "title": "Saint cults and relics",
+      "section": "Devotional Visual Culture",
+      "slug": "saint-cults-and-relics",
+      "path": "topics/06-devotional-visual-culture/saint-cults-and-relics.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-186",
+      "title": "Marian devotion",
+      "section": "Devotional Visual Culture",
+      "slug": "marian-devotion",
+      "path": "topics/06-devotional-visual-culture/marian-devotion.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-187",
+      "title": "Rosary imagery",
+      "section": "Devotional Visual Culture",
+      "slug": "rosary-imagery",
+      "path": "topics/06-devotional-visual-culture/rosary-imagery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-188",
+      "title": "Stations and pilgrimage",
+      "section": "Devotional Visual Culture",
+      "slug": "stations-and-pilgrimage",
+      "path": "topics/06-devotional-visual-culture/stations-and-pilgrimage.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-189",
+      "title": "Private devotional panels",
+      "section": "Devotional Visual Culture",
+      "slug": "private-devotional-panels",
+      "path": "topics/06-devotional-visual-culture/private-devotional-panels.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-190",
+      "title": "Devotional prints",
+      "section": "Devotional Visual Culture",
+      "slug": "devotional-prints",
+      "path": "topics/06-devotional-visual-culture/devotional-prints.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-191",
+      "title": "Books of Hours",
+      "section": "Devotional Visual Culture",
+      "slug": "books-of-hours",
+      "path": "topics/06-devotional-visual-culture/books-of-hours.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-192",
+      "title": "Choir books and illumination",
+      "section": "Devotional Visual Culture",
+      "slug": "choir-books-and-illumination",
+      "path": "topics/06-devotional-visual-culture/choir-books-and-illumination.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-193",
+      "title": "Monastic libraries",
+      "section": "Devotional Visual Culture",
+      "slug": "monastic-libraries",
+      "path": "topics/06-devotional-visual-culture/monastic-libraries.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-194",
+      "title": "Convent patronage and artists",
+      "section": "Devotional Visual Culture",
+      "slug": "convent-patronage-and-artists",
+      "path": "topics/06-devotional-visual-culture/convent-patronage-and-artists.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-195",
+      "title": "Sermons and visual interpretation",
+      "section": "Devotional Visual Culture",
+      "slug": "sermons-and-visual-interpretation",
+      "path": "topics/06-devotional-visual-culture/sermons-and-visual-interpretation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-196",
+      "title": "Sacred theater and performance",
+      "section": "Devotional Visual Culture",
+      "slug": "sacred-theater-and-performance",
+      "path": "topics/06-devotional-visual-culture/sacred-theater-and-performance.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-197",
+      "title": "Iconoclasm and survival",
+      "section": "Devotional Visual Culture",
+      "slug": "iconoclasm-and-survival",
+      "path": "topics/06-devotional-visual-culture/iconoclasm-and-survival.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-198",
+      "title": "Protestant portraits and devotion",
+      "section": "Devotional Visual Culture",
+      "slug": "protestant-portraits-and-devotion",
+      "path": "topics/06-devotional-visual-culture/protestant-portraits-and-devotion.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-199",
+      "title": "Religious decorum",
+      "section": "Devotional Visual Culture",
+      "slug": "religious-decorum",
+      "path": "topics/06-devotional-visual-culture/religious-decorum.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-200",
+      "title": "Sacred images in the home",
+      "section": "Devotional Visual Culture",
+      "slug": "sacred-images-in-the-home",
+      "path": "topics/06-devotional-visual-culture/sacred-images-in-the-home.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-201",
+      "title": "Early Netherlandish realism",
+      "section": "Northern Renaissance",
+      "slug": "early-netherlandish-realism",
+      "path": "topics/07-northern-renaissance/early-netherlandish-realism.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-202",
+      "title": "Rogier van der Weyden",
+      "section": "Northern Renaissance",
+      "slug": "rogier-van-der-weyden",
+      "path": "topics/07-northern-renaissance/rogier-van-der-weyden.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-203",
+      "title": "Robert Campin",
+      "section": "Northern Renaissance",
+      "slug": "robert-campin",
+      "path": "topics/07-northern-renaissance/robert-campin.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-204",
+      "title": "Hugo van der Goes",
+      "section": "Northern Renaissance",
+      "slug": "hugo-van-der-goes",
+      "path": "topics/07-northern-renaissance/hugo-van-der-goes.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-205",
+      "title": "Hans Memling",
+      "section": "Northern Renaissance",
+      "slug": "hans-memling",
+      "path": "topics/07-northern-renaissance/hans-memling.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-206",
+      "title": "Gerard David",
+      "section": "Northern Renaissance",
+      "slug": "gerard-david",
+      "path": "topics/07-northern-renaissance/gerard-david.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-207",
+      "title": "Hieronymus Bosch",
+      "section": "Northern Renaissance",
+      "slug": "hieronymus-bosch",
+      "path": "topics/07-northern-renaissance/hieronymus-bosch.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-208",
+      "title": "Joachim Patinir",
+      "section": "Northern Renaissance",
+      "slug": "joachim-patinir",
+      "path": "topics/07-northern-renaissance/joachim-patinir.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-209",
+      "title": "Quentin Massys",
+      "section": "Northern Renaissance",
+      "slug": "quentin-massys",
+      "path": "topics/07-northern-renaissance/quentin-massys.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-210",
+      "title": "Jan Gossaert",
+      "section": "Northern Renaissance",
+      "slug": "jan-gossaert",
+      "path": "topics/07-northern-renaissance/jan-gossaert.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-211",
+      "title": "Bernard van Orley",
+      "section": "Northern Renaissance",
+      "slug": "bernard-van-orley",
+      "path": "topics/07-northern-renaissance/bernard-van-orley.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-212",
+      "title": "Hans Baldung Grien",
+      "section": "Northern Renaissance",
+      "slug": "hans-baldung-grien",
+      "path": "topics/07-northern-renaissance/hans-baldung-grien.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-213",
+      "title": "Matthias Grunewald",
+      "section": "Northern Renaissance",
+      "slug": "matthias-grunewald",
+      "path": "topics/07-northern-renaissance/matthias-grunewald.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-214",
+      "title": "Albrecht Altdorfer",
+      "section": "Northern Renaissance",
+      "slug": "albrecht-altdorfer",
+      "path": "topics/07-northern-renaissance/albrecht-altdorfer.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-215",
+      "title": "Danube school",
+      "section": "Northern Renaissance",
+      "slug": "danube-school",
+      "path": "topics/07-northern-renaissance/danube-school.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-216",
+      "title": "German woodcut workshops",
+      "section": "Northern Renaissance",
+      "slug": "german-woodcut-workshops",
+      "path": "topics/07-northern-renaissance/german-woodcut-workshops.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-217",
+      "title": "Engraving in the north",
+      "section": "Northern Renaissance",
+      "slug": "engraving-in-the-north",
+      "path": "topics/07-northern-renaissance/engraving-in-the-north.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-218",
+      "title": "Netherlandish triptychs",
+      "section": "Northern Renaissance",
+      "slug": "netherlandish-triptychs",
+      "path": "topics/07-northern-renaissance/netherlandish-triptychs.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-219",
+      "title": "Antwerp art market",
+      "section": "Northern Renaissance",
+      "slug": "antwerp-art-market",
+      "path": "topics/07-northern-renaissance/antwerp-art-market.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-220",
+      "title": "Bruges merchant patronage",
+      "section": "Northern Renaissance",
+      "slug": "bruges-merchant-patronage",
+      "path": "topics/07-northern-renaissance/bruges-merchant-patronage.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-221",
+      "title": "Northern portrait conventions",
+      "section": "Northern Renaissance",
+      "slug": "northern-portrait-conventions",
+      "path": "topics/07-northern-renaissance/northern-portrait-conventions.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-222",
+      "title": "Landscape prints in Germany",
+      "section": "Northern Renaissance",
+      "slug": "landscape-prints-in-germany",
+      "path": "topics/07-northern-renaissance/landscape-prints-in-germany.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-223",
+      "title": "English Tudor portraiture",
+      "section": "Northern Renaissance",
+      "slug": "english-tudor-portraiture",
+      "path": "topics/07-northern-renaissance/english-tudor-portraiture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-224",
+      "title": "French Renaissance courts",
+      "section": "Northern Renaissance",
+      "slug": "french-renaissance-courts",
+      "path": "topics/07-northern-renaissance/french-renaissance-courts.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-225",
+      "title": "Iberian Renaissance exchange",
+      "section": "Northern Renaissance",
+      "slug": "iberian-renaissance-exchange",
+      "path": "topics/07-northern-renaissance/iberian-renaissance-exchange.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-226",
+      "title": "Gutenberg and movable type",
+      "section": "Books Prints Knowledge",
+      "slug": "gutenberg-and-movable-type",
+      "path": "topics/08-books-prints-knowledge/gutenberg-and-movable-type.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-227",
+      "title": "Incunabula",
+      "section": "Books Prints Knowledge",
+      "slug": "incunabula",
+      "path": "topics/08-books-prints-knowledge/incunabula.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-228",
+      "title": "Aldus Manutius",
+      "section": "Books Prints Knowledge",
+      "slug": "aldus-manutius",
+      "path": "topics/08-books-prints-knowledge/aldus-manutius.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-229",
+      "title": "Italic type",
+      "section": "Books Prints Knowledge",
+      "slug": "italic-type",
+      "path": "topics/08-books-prints-knowledge/italic-type.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-230",
+      "title": "Woodcut illustration in books",
+      "section": "Books Prints Knowledge",
+      "slug": "woodcut-illustration-in-books",
+      "path": "topics/08-books-prints-knowledge/woodcut-illustration-in-books.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-231",
+      "title": "Copperplate engraving and books",
+      "section": "Books Prints Knowledge",
+      "slug": "copperplate-engraving-and-books",
+      "path": "topics/08-books-prints-knowledge/copperplate-engraving-and-books.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-232",
+      "title": "Maps and cosmography",
+      "section": "Books Prints Knowledge",
+      "slug": "maps-and-cosmography",
+      "path": "topics/08-books-prints-knowledge/maps-and-cosmography.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-233",
+      "title": "Ptolemy's Geography",
+      "section": "Books Prints Knowledge",
+      "slug": "ptolemys-geography",
+      "path": "topics/08-books-prints-knowledge/ptolemys-geography.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-234",
+      "title": "Anatomical illustration",
+      "section": "Books Prints Knowledge",
+      "slug": "anatomical-illustration",
+      "path": "topics/08-books-prints-knowledge/anatomical-illustration.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-235",
+      "title": "Vesalius and Fabrica",
+      "section": "Books Prints Knowledge",
+      "slug": "vesalius-and-fabrica",
+      "path": "topics/08-books-prints-knowledge/vesalius-and-fabrica.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-236",
+      "title": "Botanical illustration",
+      "section": "Books Prints Knowledge",
+      "slug": "botanical-illustration",
+      "path": "topics/08-books-prints-knowledge/botanical-illustration.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-237",
+      "title": "Herbals and medical images",
+      "section": "Books Prints Knowledge",
+      "slug": "herbals-and-medical-images",
+      "path": "topics/08-books-prints-knowledge/herbals-and-medical-images.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-238",
+      "title": "Astronomical diagrams",
+      "section": "Books Prints Knowledge",
+      "slug": "astronomical-diagrams",
+      "path": "topics/08-books-prints-knowledge/astronomical-diagrams.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-239",
+      "title": "Copernican representation",
+      "section": "Books Prints Knowledge",
+      "slug": "copernican-representation",
+      "path": "topics/08-books-prints-knowledge/copernican-representation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-240",
+      "title": "Mathematical drawing manuals",
+      "section": "Books Prints Knowledge",
+      "slug": "mathematical-drawing-manuals",
+      "path": "topics/08-books-prints-knowledge/mathematical-drawing-manuals.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-241",
+      "title": "Perspective treatises",
+      "section": "Books Prints Knowledge",
+      "slug": "perspective-treatises",
+      "path": "topics/08-books-prints-knowledge/perspective-treatises.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-242",
+      "title": "Emblem books",
+      "section": "Books Prints Knowledge",
+      "slug": "emblem-books",
+      "path": "topics/08-books-prints-knowledge/emblem-books.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-243",
+      "title": "Alciato's Emblematum liber",
+      "section": "Books Prints Knowledge",
+      "slug": "alciatos-emblematum-liber",
+      "path": "topics/08-books-prints-knowledge/alciatos-emblematum-liber.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-244",
+      "title": "Printing privileges",
+      "section": "Books Prints Knowledge",
+      "slug": "printing-privileges",
+      "path": "topics/08-books-prints-knowledge/printing-privileges.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-245",
+      "title": "Artists' signatures in print",
+      "section": "Books Prints Knowledge",
+      "slug": "artists-signatures-in-print",
+      "path": "topics/08-books-prints-knowledge/artists-signatures-in-print.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-246",
+      "title": "Book collecting and libraries",
+      "section": "Books Prints Knowledge",
+      "slug": "book-collecting-and-libraries",
+      "path": "topics/08-books-prints-knowledge/book-collecting-and-libraries.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-247",
+      "title": "Marginalia as historical evidence",
+      "section": "Books Prints Knowledge",
+      "slug": "marginalia-as-historical-evidence",
+      "path": "topics/08-books-prints-knowledge/marginalia-as-historical-evidence.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-248",
+      "title": "Translation and vernacular learning",
+      "section": "Books Prints Knowledge",
+      "slug": "translation-and-vernacular-learning",
+      "path": "topics/08-books-prints-knowledge/translation-and-vernacular-learning.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-249",
+      "title": "News broadsheets",
+      "section": "Books Prints Knowledge",
+      "slug": "news-broadsheets",
+      "path": "topics/08-books-prints-knowledge/news-broadsheets.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-250",
+      "title": "Knowledge networks and correspondence",
+      "section": "Books Prints Knowledge",
+      "slug": "knowledge-networks-and-correspondence",
+      "path": "topics/08-books-prints-knowledge/knowledge-networks-and-correspondence.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-251",
+      "title": "Women's artistic training",
+      "section": "Gender Social History",
+      "slug": "womens-artistic-training",
+      "path": "topics/09-gender-social-history/womens-artistic-training.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-252",
+      "title": "Women as patrons",
+      "section": "Gender Social History",
+      "slug": "women-as-patrons",
+      "path": "topics/09-gender-social-history/women-as-patrons.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-253",
+      "title": "Widowhood and workshop continuity",
+      "section": "Gender Social History",
+      "slug": "widowhood-and-workshop-continuity",
+      "path": "topics/09-gender-social-history/widowhood-and-workshop-continuity.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-254",
+      "title": "Family workshops",
+      "section": "Gender Social History",
+      "slug": "family-workshops",
+      "path": "topics/09-gender-social-history/family-workshops.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-255",
+      "title": "Portraits of children",
+      "section": "Gender Social History",
+      "slug": "portraits-of-children",
+      "path": "topics/09-gender-social-history/portraits-of-children.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-256",
+      "title": "Marriage imagery",
+      "section": "Gender Social History",
+      "slug": "marriage-imagery",
+      "path": "topics/09-gender-social-history/marriage-imagery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-257",
+      "title": "Cassone wedding chests",
+      "section": "Gender Social History",
+      "slug": "cassone-wedding-chests",
+      "path": "topics/09-gender-social-history/cassone-wedding-chests.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-258",
+      "title": "Domestic interiors",
+      "section": "Gender Social History",
+      "slug": "domestic-interiors",
+      "path": "topics/09-gender-social-history/domestic-interiors.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-259",
+      "title": "Servants and invisible labor",
+      "section": "Gender Social History",
+      "slug": "servants-and-invisible-labor",
+      "path": "topics/09-gender-social-history/servants-and-invisible-labor.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-260",
+      "title": "Peasant imagery",
+      "section": "Gender Social History",
+      "slug": "peasant-imagery",
+      "path": "topics/09-gender-social-history/peasant-imagery.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-261",
+      "title": "Urban poverty and charity",
+      "section": "Gender Social History",
+      "slug": "urban-poverty-and-charity",
+      "path": "topics/09-gender-social-history/urban-poverty-and-charity.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-262",
+      "title": "Race and difference in Renaissance art",
+      "section": "Gender Social History",
+      "slug": "race-and-difference-in-renaissance-art",
+      "path": "topics/09-gender-social-history/race-and-difference-in-renaissance-art.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-263",
+      "title": "Enslavement and material culture",
+      "section": "Gender Social History",
+      "slug": "enslavement-and-material-culture",
+      "path": "topics/09-gender-social-history/enslavement-and-material-culture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-264",
+      "title": "Jewish communities and images",
+      "section": "Gender Social History",
+      "slug": "jewish-communities-and-images",
+      "path": "topics/09-gender-social-history/jewish-communities-and-images.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-265",
+      "title": "Muslim representation in Europe",
+      "section": "Gender Social History",
+      "slug": "muslim-representation-in-europe",
+      "path": "topics/09-gender-social-history/muslim-representation-in-europe.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-266",
+      "title": "Disability and the represented body",
+      "section": "Gender Social History",
+      "slug": "disability-and-the-represented-body",
+      "path": "topics/09-gender-social-history/disability-and-the-represented-body.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-267",
+      "title": "Aging and portraiture",
+      "section": "Gender Social History",
+      "slug": "aging-and-portraiture",
+      "path": "topics/09-gender-social-history/aging-and-portraiture.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-268",
+      "title": "Labor in art production",
+      "section": "Gender Social History",
+      "slug": "labor-in-art-production",
+      "path": "topics/09-gender-social-history/labor-in-art-production.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-269",
+      "title": "Art and taxation",
+      "section": "Gender Social History",
+      "slug": "art-and-taxation",
+      "path": "topics/09-gender-social-history/art-and-taxation.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-270",
+      "title": "Clothing and sumptuary laws",
+      "section": "Gender Social History",
+      "slug": "clothing-and-sumptuary-laws",
+      "path": "topics/09-gender-social-history/clothing-and-sumptuary-laws.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-271",
+      "title": "Jewelry as portrait language",
+      "section": "Gender Social History",
+      "slug": "jewelry-as-portrait-language",
+      "path": "topics/09-gender-social-history/jewelry-as-portrait-language.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-272",
+      "title": "Food and feasting in images",
+      "section": "Gender Social History",
+      "slug": "food-and-feasting-in-images",
+      "path": "topics/09-gender-social-history/food-and-feasting-in-images.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-273",
+      "title": "Music and social life",
+      "section": "Gender Social History",
+      "slug": "music-and-social-life",
+      "path": "topics/09-gender-social-history/music-and-social-life.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-274",
+      "title": "Festivals and processions",
+      "section": "Gender Social History",
+      "slug": "festivals-and-processions",
+      "path": "topics/09-gender-social-history/festivals-and-processions.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-275",
+      "title": "Art markets and prices",
+      "section": "Gender Social History",
+      "slug": "art-markets-and-prices",
+      "path": "topics/09-gender-social-history/art-markets-and-prices.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-276",
+      "title": "Renaissance and the Enlightenment",
+      "section": "Afterlives Methods",
+      "slug": "renaissance-and-the-enlightenment",
+      "path": "topics/10-afterlives-methods/renaissance-and-the-enlightenment.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-277",
+      "title": "Vasari's three ages",
+      "section": "Afterlives Methods",
+      "slug": "vasaris-three-ages",
+      "path": "topics/10-afterlives-methods/vasaris-three-ages.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-278",
+      "title": "Burckhardt and the individual",
+      "section": "Afterlives Methods",
+      "slug": "burckhardt-and-the-individual",
+      "path": "topics/10-afterlives-methods/burckhardt-and-the-individual.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-279",
+      "title": "Warburg and cultural memory",
+      "section": "Afterlives Methods",
+      "slug": "warburg-and-cultural-memory",
+      "path": "topics/10-afterlives-methods/warburg-and-cultural-memory.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-280",
+      "title": "Panofsky's iconology",
+      "section": "Afterlives Methods",
+      "slug": "panofskys-iconology",
+      "path": "topics/10-afterlives-methods/panofskys-iconology.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-281",
+      "title": "Social history of art",
+      "section": "Afterlives Methods",
+      "slug": "social-history-of-art",
+      "path": "topics/10-afterlives-methods/social-history-of-art.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-282",
+      "title": "Feminist Renaissance art history",
+      "section": "Afterlives Methods",
+      "slug": "feminist-renaissance-art-history",
+      "path": "topics/10-afterlives-methods/feminist-renaissance-art-history.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-283",
+      "title": "Postcolonial Renaissance studies",
+      "section": "Afterlives Methods",
+      "slug": "postcolonial-renaissance-studies",
+      "path": "topics/10-afterlives-methods/postcolonial-renaissance-studies.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-284",
+      "title": "Global Renaissance debates",
+      "section": "Afterlives Methods",
+      "slug": "global-renaissance-debates",
+      "path": "topics/10-afterlives-methods/global-renaissance-debates.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-285",
+      "title": "Microhistory and art",
+      "section": "Afterlives Methods",
+      "slug": "microhistory-and-art",
+      "path": "topics/10-afterlives-methods/microhistory-and-art.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-286",
+      "title": "Provenance research",
+      "section": "Afterlives Methods",
+      "slug": "provenance-research",
+      "path": "topics/10-afterlives-methods/provenance-research.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-287",
+      "title": "Attribution and connoisseurship",
+      "section": "Afterlives Methods",
+      "slug": "attribution-and-connoisseurship",
+      "path": "topics/10-afterlives-methods/attribution-and-connoisseurship.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-288",
+      "title": "Catalogues raisonnés",
+      "section": "Afterlives Methods",
+      "slug": "catalogues-raisonn-s",
+      "path": "topics/10-afterlives-methods/catalogues-raisonn-s.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-289",
+      "title": "Museum labels and narrative",
+      "section": "Afterlives Methods",
+      "slug": "museum-labels-and-narrative",
+      "path": "topics/10-afterlives-methods/museum-labels-and-narrative.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-290",
+      "title": "Reconstruction of original settings",
+      "section": "Afterlives Methods",
+      "slug": "reconstruction-of-original-settings",
+      "path": "topics/10-afterlives-methods/reconstruction-of-original-settings.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-291",
+      "title": "Digital photogrammetry",
+      "section": "Afterlives Methods",
+      "slug": "digital-photogrammetry",
+      "path": "topics/10-afterlives-methods/digital-photogrammetry.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-292",
+      "title": "Reflectance transformation imaging",
+      "section": "Afterlives Methods",
+      "slug": "reflectance-transformation-imaging",
+      "path": "topics/10-afterlives-methods/reflectance-transformation-imaging.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-293",
+      "title": "Multispectral imaging",
+      "section": "Afterlives Methods",
+      "slug": "multispectral-imaging",
+      "path": "topics/10-afterlives-methods/multispectral-imaging.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-294",
+      "title": "Historical GIS for art",
+      "section": "Afterlives Methods",
+      "slug": "historical-gis-for-art",
+      "path": "topics/10-afterlives-methods/historical-gis-for-art.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-295",
+      "title": "Linked open data for collections",
+      "section": "Afterlives Methods",
+      "slug": "linked-open-data-for-collections",
+      "path": "topics/10-afterlives-methods/linked-open-data-for-collections.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-296",
+      "title": "IIIF and digital manuscripts",
+      "section": "Afterlives Methods",
+      "slug": "iiif-and-digital-manuscripts",
+      "path": "topics/10-afterlives-methods/iiif-and-digital-manuscripts.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-297",
+      "title": "AI-assisted art history",
+      "section": "Afterlives Methods",
+      "slug": "ai-assisted-art-history",
+      "path": "topics/10-afterlives-methods/ai-assisted-art-history.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-298",
+      "title": "Object biography",
+      "section": "Afterlives Methods",
+      "slug": "object-biography",
+      "path": "topics/10-afterlives-methods/object-biography.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-299",
+      "title": "Replicas and restoration",
+      "section": "Afterlives Methods",
+      "slug": "replicas-and-restoration",
+      "path": "topics/10-afterlives-methods/replicas-and-restoration.md",
+      "status": "introductory-draft"
+    },
+    {
+      "id": "REN-300",
+      "title": "Renaissance in modern popular culture",
+      "section": "Afterlives Methods",
+      "slug": "renaissance-in-modern-popular-culture",
+      "path": "topics/10-afterlives-methods/renaissance-in-modern-popular-culture.md",
+      "status": "introductory-draft"
+    }
+  ]
+}
